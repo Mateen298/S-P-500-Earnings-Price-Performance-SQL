@@ -1,0 +1,501 @@
+ticker,sector
+T0100,Industrials
+T0101,Energy
+T0102,Communication Services
+T0103,Consumer Discretionary
+T0104,Health Care
+T0105,Energy
+T0106,Technology
+T0107,Consumer Staples
+T0108,Consumer Staples
+T0109,Financials
+T0110,Health Care
+T0111,Consumer Discretionary
+T0112,Consumer Discretionary
+T0113,Financials
+T0114,Financials
+T0115,Financials
+T0116,Real Estate
+T0117,Consumer Staples
+T0118,Industrials
+T0119,Real Estate
+T0120,Consumer Discretionary
+T0121,Technology
+T0122,Industrials
+T0123,Technology
+T0124,Technology
+T0125,Financials
+T0126,Financials
+T0127,Utilities
+T0128,Industrials
+T0129,Financials
+T0130,Financials
+T0131,Consumer Discretionary
+T0132,Technology
+T0133,Consumer Discretionary
+T0134,Communication Services
+T0135,Consumer Discretionary
+T0136,Health Care
+T0137,Technology
+T0138,Consumer Staples
+T0139,Technology
+T0140,Consumer Discretionary
+T0141,Energy
+T0142,Financials
+T0143,Consumer Staples
+T0144,Industrials
+T0145,Communication Services
+T0146,Technology
+T0147,Financials
+T0148,Financials
+T0149,Energy
+T0150,Health Care
+T0151,Industrials
+T0152,Technology
+T0153,Health Care
+T0154,Health Care
+T0155,Technology
+T0156,Consumer Staples
+T0157,Health Care
+T0158,Real Estate
+T0159,Industrials
+T0160,Industrials
+T0161,Industrials
+T0162,Industrials
+T0163,Technology
+T0164,Financials
+T0165,Consumer Discretionary
+T0166,Health Care
+T0167,Technology
+T0168,Real Estate
+T0169,Consumer Discretionary
+T0170,Industrials
+T0171,Health Care
+T0172,Energy
+T0173,Industrials
+T0174,Technology
+T0175,Consumer Staples
+T0176,Materials
+T0177,Energy
+T0178,Financials
+T0179,Technology
+T0180,Consumer Discretionary
+T0181,Utilities
+T0182,Financials
+T0183,Consumer Discretionary
+T0184,Energy
+T0185,Industrials
+T0186,Financials
+T0187,Health Care
+T0188,Health Care
+T0189,Consumer Discretionary
+T0190,Technology
+T0191,Energy
+T0192,Financials
+T0193,Financials
+T0194,Health Care
+T0195,Communication Services
+T0196,Technology
+T0197,Health Care
+T0198,Technology
+T0199,Technology
+T0200,Real Estate
+T0201,Industrials
+T0202,Health Care
+T0203,Financials
+T0204,Energy
+T0205,Health Care
+T0206,Industrials
+T0207,Industrials
+T0208,Health Care
+T0209,Financials
+T0210,Communication Services
+T0211,Utilities
+T0212,Technology
+T0213,Utilities
+T0214,Technology
+T0215,Communication Services
+T0216,Consumer Staples
+T0217,Technology
+T0218,Health Care
+T0219,Consumer Staples
+T0220,Technology
+T0221,Industrials
+T0222,Consumer Staples
+T0223,Financials
+T0224,Communication Services
+T0225,Consumer Discretionary
+T0226,Consumer Discretionary
+T0227,Health Care
+T0228,Consumer Discretionary
+T0229,Health Care
+T0230,Materials
+T0231,Financials
+T0232,Health Care
+T0233,Consumer Discretionary
+T0234,Materials
+T0235,Financials
+T0236,Real Estate
+T0237,Financials
+T0238,Financials
+T0239,Energy
+T0240,Communication Services
+T0241,Financials
+T0242,Health Care
+T0243,Energy
+T0244,Health Care
+T0245,Utilities
+T0246,Technology
+T0247,Health Care
+T0248,Financials
+T0249,Materials
+T0250,Consumer Discretionary
+T0251,Consumer Staples
+T0252,Industrials
+T0253,Communication Services
+T0254,Industrials
+T0255,Real Estate
+T0256,Health Care
+T0257,Health Care
+T0258,Consumer Discretionary
+T0259,Technology
+T0260,Consumer Discretionary
+T0261,Utilities
+T0262,Consumer Staples
+T0263,Technology
+T0264,Industrials
+T0265,Financials
+T0266,Industrials
+T0267,Industrials
+T0268,Health Care
+T0269,Materials
+T0270,Financials
+T0271,Industrials
+T0272,Industrials
+T0273,Consumer Discretionary
+T0274,Technology
+T0275,Health Care
+T0276,Communication Services
+T0277,Consumer Staples
+T0278,Communication Services
+T0279,Technology
+T0280,Utilities
+T0281,Consumer Staples
+T0282,Energy
+T0283,Financials
+T0284,Utilities
+T0285,Technology
+T0286,Technology
+T0287,Technology
+T0288,Consumer Discretionary
+T0289,Consumer Discretionary
+T0290,Consumer Discretionary
+T0291,Financials
+T0292,Technology
+T0293,Industrials
+T0294,Consumer Discretionary
+T0295,Industrials
+T0296,Technology
+T0297,Health Care
+T0298,Utilities
+T0299,Financials
+T0300,Consumer Staples
+T0301,Industrials
+T0302,Industrials
+T0303,Consumer Discretionary
+T0304,Financials
+T0305,Technology
+T0306,Consumer Staples
+T0307,Materials
+T0308,Consumer Staples
+T0309,Technology
+T0310,Health Care
+T0311,Health Care
+T0312,Technology
+T0313,Industrials
+T0314,Consumer Staples
+T0315,Health Care
+T0316,Energy
+T0317,Consumer Staples
+T0318,Technology
+T0319,Communication Services
+T0320,Energy
+T0321,Consumer Discretionary
+T0322,Financials
+T0323,Industrials
+T0324,Industrials
+T0325,Technology
+T0326,Industrials
+T0327,Industrials
+T0328,Consumer Staples
+T0329,Consumer Staples
+T0330,Health Care
+T0331,Communication Services
+T0332,Energy
+T0333,Energy
+T0334,Technology
+T0335,Technology
+T0336,Industrials
+T0337,Consumer Discretionary
+T0338,Financials
+T0339,Materials
+T0340,Health Care
+T0341,Consumer Discretionary
+T0342,Financials
+T0343,Industrials
+T0344,Technology
+T0345,Health Care
+T0346,Technology
+T0347,Industrials
+T0348,Consumer Staples
+T0349,Health Care
+T0350,Health Care
+T0351,Financials
+T0352,Consumer Discretionary
+T0353,Consumer Discretionary
+T0354,Health Care
+T0355,Financials
+T0356,Technology
+T0357,Communication Services
+T0358,Financials
+T0359,Health Care
+T0360,Technology
+T0361,Communication Services
+T0362,Technology
+T0363,Technology
+T0364,Technology
+T0365,Technology
+T0366,Energy
+T0367,Consumer Discretionary
+T0368,Health Care
+T0369,Consumer Staples
+T0370,Industrials
+T0371,Consumer Discretionary
+T0372,Financials
+T0373,Energy
+T0374,Health Care
+T0375,Communication Services
+T0376,Technology
+T0377,Communication Services
+T0378,Communication Services
+T0379,Consumer Staples
+T0380,Industrials
+T0381,Health Care
+T0382,Technology
+T0383,Financials
+T0384,Communication Services
+T0385,Consumer Discretionary
+T0386,Consumer Discretionary
+T0387,Financials
+T0388,Communication Services
+T0389,Energy
+T0390,Technology
+T0391,Consumer Discretionary
+T0392,Consumer Staples
+T0393,Industrials
+T0394,Communication Services
+T0395,Real Estate
+T0396,Utilities
+T0397,Consumer Staples
+T0398,Communication Services
+T0399,Health Care
+T0400,Industrials
+T0401,Consumer Discretionary
+T0402,Communication Services
+T0403,Communication Services
+T0404,Communication Services
+T0405,Financials
+T0406,Health Care
+T0407,Health Care
+T0408,Technology
+T0409,Consumer Staples
+T0410,Financials
+T0411,Health Care
+T0412,Financials
+T0413,Communication Services
+T0414,Health Care
+T0415,Consumer Staples
+T0416,Utilities
+T0417,Health Care
+T0418,Technology
+T0419,Communication Services
+T0420,Real Estate
+T0421,Technology
+T0422,Communication Services
+T0423,Consumer Staples
+T0424,Utilities
+T0425,Technology
+T0426,Technology
+T0427,Real Estate
+T0428,Technology
+T0429,Consumer Discretionary
+T0430,Financials
+T0431,Financials
+T0432,Communication Services
+T0433,Consumer Discretionary
+T0434,Utilities
+T0435,Consumer Discretionary
+T0436,Communication Services
+T0437,Technology
+T0438,Financials
+T0439,Technology
+T0440,Health Care
+T0441,Health Care
+T0442,Communication Services
+T0443,Financials
+T0444,Technology
+T0445,Real Estate
+T0446,Energy
+T0447,Utilities
+T0448,Consumer Discretionary
+T0449,Health Care
+T0450,Consumer Discretionary
+T0451,Technology
+T0452,Technology
+T0453,Financials
+T0454,Technology
+T0455,Consumer Discretionary
+T0456,Energy
+T0457,Financials
+T0458,Consumer Discretionary
+T0459,Industrials
+T0460,Consumer Discretionary
+T0461,Financials
+T0462,Health Care
+T0463,Financials
+T0464,Industrials
+T0465,Financials
+T0466,Health Care
+T0467,Consumer Staples
+T0468,Energy
+T0469,Consumer Discretionary
+T0470,Technology
+T0471,Technology
+T0472,Real Estate
+T0473,Utilities
+T0474,Consumer Discretionary
+T0475,Real Estate
+T0476,Consumer Discretionary
+T0477,Financials
+T0478,Financials
+T0479,Utilities
+T0480,Technology
+T0481,Health Care
+T0482,Industrials
+T0483,Technology
+T0484,Consumer Discretionary
+T0485,Financials
+T0486,Energy
+T0487,Communication Services
+T0488,Consumer Staples
+T0489,Communication Services
+T0490,Communication Services
+T0491,Consumer Staples
+T0492,Industrials
+T0493,Communication Services
+T0494,Health Care
+T0495,Consumer Discretionary
+T0496,Communication Services
+T0497,Consumer Discretionary
+T0498,Utilities
+T0499,Industrials
+T0500,Health Care
+T0501,Utilities
+T0502,Technology
+T0503,Financials
+T0504,Technology
+T0505,Real Estate
+T0506,Financials
+T0507,Consumer Staples
+T0508,Health Care
+T0509,Consumer Staples
+T0510,Communication Services
+T0511,Industrials
+T0512,Materials
+T0513,Financials
+T0514,Health Care
+T0515,Communication Services
+T0516,Consumer Staples
+T0517,Health Care
+T0518,Industrials
+T0519,Consumer Discretionary
+T0520,Financials
+T0521,Communication Services
+T0522,Technology
+T0523,Communication Services
+T0524,Technology
+T0525,Materials
+T0526,Financials
+T0527,Health Care
+T0528,Communication Services
+T0529,Financials
+T0530,Communication Services
+T0531,Technology
+T0532,Financials
+T0533,Financials
+T0534,Utilities
+T0535,Technology
+T0536,Financials
+T0537,Industrials
+T0538,Financials
+T0539,Technology
+T0540,Industrials
+T0541,Consumer Discretionary
+T0542,Consumer Discretionary
+T0543,Energy
+T0544,Consumer Discretionary
+T0545,Financials
+T0546,Communication Services
+T0547,Communication Services
+T0548,Financials
+T0549,Consumer Staples
+T0550,Financials
+T0551,Industrials
+T0552,Consumer Staples
+T0553,Industrials
+T0554,Industrials
+T0555,Health Care
+T0556,Financials
+T0557,Health Care
+T0558,Communication Services
+T0559,Health Care
+T0560,Financials
+T0561,Communication Services
+T0562,Financials
+T0563,Health Care
+T0564,Consumer Staples
+T0565,Health Care
+T0566,Consumer Staples
+T0567,Communication Services
+T0568,Financials
+T0569,Communication Services
+T0570,Technology
+T0571,Health Care
+T0572,Consumer Staples
+T0573,Financials
+T0574,Financials
+T0575,Industrials
+T0576,Industrials
+T0577,Industrials
+T0578,Health Care
+T0579,Consumer Discretionary
+T0580,Health Care
+T0581,Health Care
+T0582,Financials
+T0583,Real Estate
+T0584,Health Care
+T0585,Financials
+T0586,Health Care
+T0587,Industrials
+T0588,Materials
+T0589,Energy
+T0590,Health Care
+T0591,Consumer Discretionary
+T0592,Energy
+T0593,Financials
+T0594,Industrials
+T0595,Technology
+T0596,Energy
+T0597,Health Care
+T0598,Financials
+T0599,Consumer Discretionary

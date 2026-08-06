@@ -1,0 +1,23 @@
+sector,beat_and_raise,n_events,avg_30d_drift_pct
+Communication Services,1,215,3.14
+Communication Services,0,361,0.81
+Consumer Discretionary,1,534,11.06
+Consumer Discretionary,0,162,0.22
+Consumer Staples,1,162,2.68
+Consumer Staples,0,318,0.41
+Energy,1,107,3.13
+Energy,0,217,0.51
+Financials,1,333,3.09
+Financials,0,615,0.57
+Health Care,1,316,3.11
+Health Care,0,548,0.64
+Industrials,1,249,3.02
+Industrials,0,435,0.33
+Materials,1,43,3.41
+Materials,0,77,0.35
+Real Estate,1,72,3.02
+Real Estate,0,108,0.56
+Technology,1,677,10.98
+Technology,0,223,1.16
+Utilities,1,74,2.46
+Utilities,0,154,0.65
